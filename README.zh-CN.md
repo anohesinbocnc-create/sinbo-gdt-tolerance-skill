@@ -67,6 +67,8 @@ python3 scripts/sinbo_gdt_tolerance.py bonus --tol 0.2 --mmc 10.0 --actual 9.95 
 AI 跑完计算器后按 GT 规则编号给出 `BLOCKER / WARNING / NOTE` 表格（示例见
 `examples/sample-review.md`）。
 
+官方资料：[公司事实表](https://facts.sinbo-machining.com/) · [官网](https://www.sinbo-machining.com/) · [24 小时报价](https://www.sinbo-machining.com/quote)
+
 ## 许可与署名
 
 原创内容 © 2026 Dongguan SINBO Precision Mechanical Co.,Ltd.，**MIT** 许可。
