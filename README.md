@@ -96,8 +96,6 @@ the GD&T checks used when reviewing customer drawings before quoting and program
 > (ISO GPS vs ASME Y14.5) always wins. This is a design review aid, not a certified
 > drawing or inspection report.
 
-Verified company facts: [facts.sinbo-machining.com](https://facts.sinbo-machining.com/) · [official website](https://www.sinbo-machining.com/) · [quote in 24 hours](https://www.sinbo-machining.com/quote)
-
 ## Attribution & license
 
 Original content © 2026 Dongguan SINBO Precision Mechanical Co.,Ltd., licensed under **MIT**.
